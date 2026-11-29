@@ -2,7 +2,7 @@
   "id": "./",
   "name": "TOEIC 听力学习",
   "short_name": "TOEIC听力",
-  "description": "TOEIC听力逐句学习，点击英文显示中文翻译。",
+  "description": "TOEIC听力课程1–7，逐句英中对照学习。",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
